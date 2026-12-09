@@ -4,5 +4,5 @@ if(toggle&&navigation){toggle.addEventListener('click',()=>{const open=toggle.ge
 const buttons=document.querySelectorAll('[data-period]');
 const papers=[...document.querySelectorAll('.publications li')];
 const counter=document.getElementById('paper-count');
-if(counter){function filter(period){let count=0;papers.forEach(p=>{const year=Number(p.dataset.year);const show=period==='all'||(period==='recent'?year>=2024:year<2024);p.hidden=!show;if(show)count++;});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.period===period)));counter.textContent=document.documentElement.lang==='en'?`${count} publications`:`共 ${count} 篇论文`;}
+if(buttons.length&&papers.length){function filter(period){let count=0;papers.forEach(p=>{const year=Number(p.dataset.year);const show=period==='all'||(period==='recent'?year>=2024:year<2024);p.hidden=!show;if(show)count++;});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.period===period)));if(counter)counter.textContent=document.documentElement.lang==='en'?`${count} journal articles`:`共 ${count} 篇期刊论文`;}
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.period)));filter('all');}
