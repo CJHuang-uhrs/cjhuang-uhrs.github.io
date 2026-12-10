@@ -4,3 +4,14 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{header,footer,.filter,.skip{display:none}main{padding:0;min-height:0}.profile{margin-bottom:20px}section{break-inside:avoid}.publications li{break-inside:avoid}.publications{break-inside:auto}a{color:inherit}}
 
 .academic-links{margin-top:18px;display:flex;align-items:center}.scholar-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:6px}.scholar-link:hover{background:#eef4fa}.scholar-link img{display:block;width:32px;height:32px}
+
+/* Color-coded news categories, kept inline for comfortable wrapping on phones. */
+.news-body{min-width:0}
+.news-tag{display:inline-block;padding:2px 9px;margin:0 8px 0 0;border:1px solid transparent;border-radius:999px;font-size:13px;font-weight:700;line-height:1.4;letter-spacing:.35px;vertical-align:2px;white-space:nowrap}
+.news-paper{color:#5a47a5;background:#f2efff;border-color:#ddd5fa}
+.news-grant{color:#9a433d;background:#fff0ee;border-color:#efd2ce}
+.news-award{color:#8a4d73;background:#f9eff5;border-color:#e8cfdf}
+.news-talk{color:#285f8f;background:#edf5fc;border-color:#cbdfee}
+.news-service{color:#34734a;background:#eef8f0;border-color:#cfe8d5}
+.news-student{color:#28706d;background:#edf8f7;border-color:#cce7e4}
+.news-preprint{color:#9a651d;background:#fff6e8;border-color:#ecd8b7}
